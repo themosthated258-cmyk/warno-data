@@ -1,8 +1,10 @@
 # WARNO Data Feed & Asset CDN
 
-Static game metadata (`meta/*.json`, `data/maps_pool.json`), `manifest.json`, and WebP unit/division assets for WARNO Server Console.
+Static game metadata, WebP unit/division assets, and tactical combat datasets for **WARNO Server Console** and **WARNO Tactical Toolbox**.
 
-- Data Version: `r217301-02d42c06` (revision `217301`)
-- Files: `3485`
-- Manifest Feed: `https://themosthated258-cmyk.github.io/warno-data/manifest.json`
-- Image CDN Base: `https://cdn.jsdelivr.net/gh/themosthated258-cmyk/warno-data@main`
+- **Latest Version**: `r217301-f6bd29ec` (Revision `r217301`)
+- **Console Hot-Update Feed**: `https://themosthated258-cmyk.github.io/warno-data/manifest.json`
+- **Console Image CDN Base**: `https://cdn.jsdelivr.net/gh/themosthated258-cmyk/warno-data@main`
+- **Tactical Toolbox Feed**: `https://themosthated258-cmyk.github.io/warno-data/tactical/manifest.json`
+- **Latest Changelog JSON**: `https://themosthated258-cmyk.github.io/warno-data/latest_changelog.json`
+- **Full Changelog**: [CHANGELOG.md](./CHANGELOG.md)

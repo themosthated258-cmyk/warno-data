@@ -1,0 +1,11 @@
+{
+  "data_version": "r217301-f6bd29ec",
+  "division_images_dir": "web/images/divisions",
+  "divisions_count": 411,
+  "generated_at": "2026-12-26T06:38:48.121680700+00:00",
+  "maps_count": 159,
+  "playable_divisions_count": 79,
+  "revision": 217301,
+  "unit_images_dir": "web/images/units",
+  "units_count": 3398
+}
