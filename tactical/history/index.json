@@ -1,0 +1,18 @@
+{
+  "latest": 217301,
+  "revisions": [
+    {
+      "revision": 217301,
+      "prev_revision": null,
+      "generated_at": "2026-12-27T08:23:09Z",
+      "summary": "初始全量基线（8/8 战术数据全量覆盖）",
+      "counts": {
+        "artillery": 321,
+        "aircraft": 228,
+        "arty_mobility": 293,
+        "targets": 2923
+      },
+      "file": "r217301.json"
+    }
+  ]
+}

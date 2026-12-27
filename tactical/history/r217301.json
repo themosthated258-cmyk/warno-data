@@ -1,0 +1,83 @@
+{
+  "revision": 217301,
+  "prev_revision": null,
+  "generated_at": "2026-12-27T08:23:09Z",
+  "has_changes": false,
+  "summary": "初始全量基线（8/8 战术数据全量覆盖）",
+  "counts": {
+    "artillery": 321,
+    "aircraft": 228,
+    "arty_mobility": 293,
+    "targets": 2923
+  },
+  "artillery": {
+    "added_count": 0,
+    "removed_count": 0,
+    "changed_count": 0,
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "per_field": {},
+    "truncated": false
+  },
+  "aircraft": {
+    "added_count": 0,
+    "removed_count": 0,
+    "changed_count": 0,
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "per_field": {},
+    "truncated": false
+  },
+  "arty_mobility": {
+    "added_count": 0,
+    "removed_count": 0,
+    "changed_count": 0,
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "per_field": {},
+    "truncated": false
+  },
+  "targets": {
+    "added_count": 0,
+    "removed_count": 0,
+    "changed_count": 0,
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "per_field": {},
+    "truncated": false
+  },
+  "damage": {
+    "added_count": 0,
+    "removed_count": 0,
+    "changed_count": 0,
+    "changed_cells": 0,
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "truncated": false
+  },
+  "fires": {
+    "added_count": 0,
+    "removed_count": 0,
+    "changed_count": 0,
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "per_field": {},
+    "truncated": false
+  },
+  "burn_weapons": {
+    "added_count": 0,
+    "removed_count": 0,
+    "changed_count": 0,
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "per_field": {},
+    "truncated": false
+  }
+}
