@@ -2,18 +2,25 @@
   "counts": {
     "aircraft_rows": 228,
     "artillery_rows": 321,
+    "arty_mobility_units": 293,
     "burn_rows": 84,
     "fire_descriptors": 6,
-    "terrain": 12
+    "targets_count": 2923,
+    "terrain": 12,
+    "xp_packs": 4
   },
   "files": {
     "aircraft_bombs.json": {
-      "sha256": "2459edd9b031e3b38639ca6d42cf8f6cf919f21b816d195887ece0601c2b6197",
-      "size_bytes": 200217
+      "sha256": "b7cf7e0281a8302ae5c06ed525553458f1ac441269ed18c01d27ce861fdb3b93",
+      "size_bytes": 218818
     },
     "artillery.json": {
       "sha256": "9797e9ec448f35969c1a4e6693f149d389895ca41a1d773ceb8b7511cebf5c1b",
       "size_bytes": 334792
+    },
+    "arty_mobility.json": {
+      "sha256": "b8404bf03f773b8cb9cf9c48ee030c0a8805544830dc69806a313123cb51a5d9",
+      "size_bytes": 114961
     },
     "damage_resistance.json": {
       "sha256": "73bb5ddd403312f5c9d8b45287b43229f6edf0da546429844ae9e868ef98b99c",
@@ -27,12 +34,20 @@
       "sha256": "cdcc6b0b5b38cf49627322535e9c2277b8e7ce6c460f06bfa4b510e309f66fa5",
       "size_bytes": 76134
     },
+    "targets.json": {
+      "sha256": "e46ed8ca46b73632a32b2bce414dee31e5353848ad33ee53b561c7997ed80fb4",
+      "size_bytes": 505522
+    },
     "terrains_and_constants.json": {
       "sha256": "f8bfc80bcf870439051911be34cc9b85554eef04ea0ab51b1d573d0561530fb3",
       "size_bytes": 793397
+    },
+    "xp_meta.json": {
+      "sha256": "8d584c3c3079b166a9e6983e9092477d206014274534afc1ebdf9ff5f0360dc4",
+      "size_bytes": 2176
     }
   },
-  "generated_at": "2026-12-26T06:38:54.844148800+00:00",
+  "generated_at": "2026-12-27T06:00:06.599852400+00:00",
   "gru_per_meter": 1.0,
   "revision": 217301,
   "source_zip": "base.zip"

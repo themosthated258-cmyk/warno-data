@@ -1,0 +1,127 @@
+{
+  "const": {
+    "base_regen_s": 0.5,
+    "max_supp": 500,
+    "rout_exit": 400,
+    "rout_thr": 400,
+    "stun_dur_s": 4.0,
+    "stun_regen_s": 1.0,
+    "supp_per_hp": 25
+  },
+  "mp": {
+    "clears_reservist": true,
+    "heal_s": 1.25,
+    "range_m": 500,
+    "reservist_mult": 1.5
+  },
+  "packs": {
+    "arty": [
+      {
+        "aim": 1.0,
+        "disp": 1.0,
+        "regen_s": 1.25,
+        "supp_mult": 1.0
+      },
+      {
+        "aim": 0.85,
+        "disp": 0.94,
+        "regen_s": 1.9,
+        "supp_mult": 0.94
+      },
+      {
+        "aim": 0.7,
+        "disp": 0.88,
+        "regen_s": 2.3,
+        "supp_mult": 0.88
+      },
+      {
+        "aim": 0.55,
+        "disp": 0.84,
+        "regen_s": 2.7,
+        "supp_mult": 0.76
+      }
+    ],
+    "helo": [
+      {
+        "aim": 1.0,
+        "disp": 1.0,
+        "regen_s": 1.25,
+        "supp_mult": 1.0
+      },
+      {
+        "aim": 0.8,
+        "disp": 1.0,
+        "regen_s": 2.5,
+        "supp_mult": 1.0
+      },
+      {
+        "aim": 0.6,
+        "disp": 1.0,
+        "regen_s": 3.5,
+        "supp_mult": 0.75
+      },
+      {
+        "aim": 0.4,
+        "disp": 1.0,
+        "regen_s": 4.5,
+        "supp_mult": 0.55
+      }
+    ],
+    "sf": [
+      {
+        "aim": 1.0,
+        "disp": 1.0,
+        "regen_s": 0.5,
+        "supp_mult": 1.0
+      },
+      {
+        "aim": 0.9,
+        "disp": 1.0,
+        "regen_s": 2.8,
+        "supp_mult": 0.8
+      },
+      {
+        "aim": 0.8,
+        "disp": 1.0,
+        "regen_s": 3.4,
+        "supp_mult": 0.7
+      },
+      {
+        "aim": 0.7,
+        "disp": 1.0,
+        "regen_s": 3.8,
+        "supp_mult": 0.6
+      }
+    ],
+    "std": [
+      {
+        "aim": 1.0,
+        "disp": 1.0,
+        "regen_s": 1.25,
+        "supp_mult": 1.0
+      },
+      {
+        "aim": 0.96,
+        "disp": 1.0,
+        "regen_s": 2.4,
+        "supp_mult": 0.86
+      },
+      {
+        "aim": 0.92,
+        "disp": 1.0,
+        "regen_s": 2.8,
+        "supp_mult": 0.78
+      },
+      {
+        "aim": 0.88,
+        "disp": 1.0,
+        "regen_s": 3.2,
+        "supp_mult": 0.68
+      }
+    ]
+  },
+  "resolute": {
+    "heal_s": 0.5,
+    "supp_mult": 0.8
+  }
+}

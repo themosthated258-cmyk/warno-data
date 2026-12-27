@@ -1,14 +1,8 @@
 {
   "base_url": "https://themosthated258-cmyk.github.io/warno-data",
   "data_version": "r217301-f6bd29ec",
-  "file_count": 3485,
+  "file_count": 3484,
   "files": [
-    {
-      "path": "data/maps_pool.json",
-      "sha256": "33ebaeb2e9de57f986351cade37bb175f3e3388a885ef5defa2f801654bb7bad",
-      "size_bytes": 20616,
-      "url": "https://themosthated258-cmyk.github.io/warno-data/data/maps_pool.json"
-    },
     {
       "path": "images/divisions/10.webp",
       "sha256": "ff9c37a755e3572bbf2a5d5176af30990a0ab3b6b3869e3d2de4fdb0284adb8c",
@@ -20914,7 +20908,7 @@
       "url": "https://themosthated258-cmyk.github.io/warno-data/meta/unit_prices.json"
     }
   ],
-  "generated_at": "2026-12-26T06:43:11.838748400+00:00",
+  "generated_at": "2026-12-27T06:00:07.390243900+00:00",
   "revision": 217301,
   "schema": 1
 }
